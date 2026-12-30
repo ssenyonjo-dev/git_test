@@ -1,0 +1,9 @@
+- Working tree is where project files are worked on and modified from
+
+- An untracked file is a file that has not been put yet into the staging area
+
+- Staging area is where project files are staged before they are committed
+
+- To commit is to save project files and their changes to the Git directory
+
+- Remote repository (origin) is a copy of a developer's project files that is stored on a server
